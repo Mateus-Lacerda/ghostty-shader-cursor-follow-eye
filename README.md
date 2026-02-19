@@ -6,6 +6,10 @@ A Ghostty terminal shader that renders a small eye on the right side of the scre
 
 The eye sits centered vertically on the right side of the terminal. The iris tracks the cursor's vertical position with a smooth easing animation. Every few seconds it blinks.
 
+
+https://github.com/user-attachments/assets/e07b3bf9-9e58-44b9-bae9-a14a3f768996
+
+
 ## Installation
 
 ```bash
